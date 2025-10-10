@@ -1,4 +1,4 @@
-# TIA - AI-Powered Tariff & Trade Intelligence
+# TIA - AI-Powered Tariff & Trade Intelligence Analyst
 
 ## Quickstart
 
